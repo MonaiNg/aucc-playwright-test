@@ -1,0 +1,98 @@
+- generic [ref=f19e1]:
+  - button "" [ref=f19e2] [cursor=pointer]
+  - banner [ref=f19e4]:
+    - generic [ref=f19e5]:
+      - heading [level=2] [ref=f19e6]:
+        - link " AUCC Submission System" [ref=f19e7] [cursor=pointer]:
+          - /url: index.php
+          - generic [ref=f19e8]: 
+          - generic [ref=f19e9]:
+            - strong [ref=f19e10]: AUCC
+            - generic [ref=f19e11]: Submission System
+      - text:   
+  - main [ref=f19e12]:
+    - generic [ref=f19e15]:
+      - link " Back to user type selection" [ref=f19e16] [cursor=pointer]:
+        - /url: index.php
+        - generic [ref=f19e17]: 
+        - text: Back to user type selection
+      - generic [ref=f19e18]:
+        - generic [ref=f19e19]:
+          - generic [ref=f19e20]:
+            - generic [ref=f19e21]:
+              - generic [ref=f19e22]: 
+              - text: AUCC2027 SYSTEM
+            - generic [ref=f19e23]: 
+            - paragraph [ref=f19e25]: USER & PRESENTER
+            - heading "Presenter / Participant" [level=1] [ref=f19e26]
+            - paragraph [ref=f19e27]: Access paper submission, registration and your personal status tracking.
+          - generic [ref=f19e28]:
+            - generic [ref=f19e29]:
+              - generic [ref=f19e30]: 
+              - generic [ref=f19e31]: Submit and update papers
+            - generic [ref=f19e32]:
+              - generic [ref=f19e33]: 
+              - generic [ref=f19e34]: Track decisions and payments
+            - generic [ref=f19e35]:
+              - generic [ref=f19e36]: 
+              - generic [ref=f19e37]: Protected account authentication
+        - generic [ref=f19e39]:
+          - generic [ref=f19e40]:
+            - text: SIGN IN
+            - heading " Sign in" [level=2] [ref=f19e41]:
+              - generic [ref=f19e42]: 
+              - text: Sign in
+            - paragraph [ref=f19e43]: Enter your account details to continue.
+          - text: 
+          - generic [ref=f19e44]:
+            - generic [ref=f19e45]: 
+            - generic [ref=f19e46]: No account was found for the selected user type.
+          - generic [ref=f19e47]:
+            - generic [ref=f19e48]:
+              - generic [ref=f19e49]:
+                - generic [ref=f19e50]: 
+                - text: Email
+              - generic [ref=f19e51]:
+                - generic [ref=f19e52]: 
+                - textbox " Email" [active] [ref=f19e53]:
+                  - /placeholder: you@example.com
+            - generic [ref=f19e54]:
+              - generic [ref=f19e55]:
+                - generic [ref=f19e56]:
+                  - generic [ref=f19e57]: 
+                  - text: Password
+                - link " Forgot password?" [ref=f19e58] [cursor=pointer]:
+                  - /url: index.php?p=forgetpassword
+                  - generic [ref=f19e59]: 
+                  - text: Forgot password?
+              - generic [ref=f19e60]:
+                - generic [ref=f19e61]: 
+                - textbox " Password" [ref=f19e62]:
+                  - /placeholder: Enter your password
+                - button "แสดงรหัสผ่าน" [ref=f19e63] [cursor=pointer]:
+                  - generic [ref=f19e64]: 
+            - button " User Sign in " [ref=f19e65] [cursor=pointer]:
+              - generic [ref=f19e66]:
+                - generic [ref=f19e67]: 
+                - text: User Sign in
+              - generic [ref=f19e68]: 
+            - generic [ref=f19e69]:
+              - text: No account yet?
+              - link " Create an account" [ref=f19e70] [cursor=pointer]:
+                - /url: index.php?p=register
+                - generic [ref=f19e71]: 
+                - text: Create an account
+          - generic [ref=f19e72]:
+            - generic [ref=f19e73]: 
+            - generic [ref=f19e74]: Passwords are never stored in readable form.
+  - contentinfo [ref=f19e75]:
+    - generic [ref=f19e76]:
+      - generic [ref=f19e77]:
+        - generic [ref=f19e78]: 
+        - text: © 2026
+        - strong [ref=f19e79]: AUCC2027 Submission System
+      - generic [ref=f19e80]:
+        - generic [ref=f19e81]: 
+        - text: Secure Conference Digital Platform
+  - link "" [ref=f19e82] [cursor=pointer]:
+    - /url: "#"

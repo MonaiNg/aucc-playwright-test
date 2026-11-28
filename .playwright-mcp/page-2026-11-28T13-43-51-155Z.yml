@@ -1,0 +1,89 @@
+- generic [ref=f6e1]:
+  - button "" [ref=f6e2] [cursor=pointer]
+  - banner [ref=f6e4]:
+    - generic [ref=f6e5]:
+      - heading [level=2] [ref=f6e6]:
+        - link " AUCC Submission System" [ref=f6e7] [cursor=pointer]:
+          - /url: index.php
+          - generic [ref=f6e8]: 
+          - generic [ref=f6e9]:
+            - strong [ref=f6e10]: AUCC
+            - generic [ref=f6e11]: Submission System
+      - text:   
+  - main [ref=f6e12]:
+    - generic [ref=f6e15]:
+      - link " Back to user type selection" [ref=f6e16] [cursor=pointer]:
+        - /url: index.php
+        - generic [ref=f6e17]: 
+        - text: Back to user type selection
+      - generic [ref=f6e18]:
+        - generic [ref=f6e19]:
+          - generic [ref=f6e20]:
+            - generic [ref=f6e21]:
+              - generic [ref=f6e22]: 
+              - text: AUCC2027 SYSTEM
+            - generic [ref=f6e23]: 
+            - paragraph [ref=f6e25]: ADMIN CONTROL CENTER
+            - heading "Administrator" [level=1] [ref=f6e26]
+            - paragraph [ref=f6e27]: Access conference controls, users, reports and system settings.
+          - generic [ref=f6e28]:
+            - generic [ref=f6e29]:
+              - generic [ref=f6e30]: 
+              - generic [ref=f6e31]: Manage conference information
+            - generic [ref=f6e32]:
+              - generic [ref=f6e33]: 
+              - generic [ref=f6e34]: Reports and access control
+            - generic [ref=f6e35]:
+              - generic [ref=f6e36]: 
+              - generic [ref=f6e37]: Protected account authentication
+        - generic [ref=f6e39]:
+          - generic [ref=f6e40]:
+            - text: SIGN IN
+            - heading " Sign in" [level=2] [ref=f6e41]:
+              - generic [ref=f6e42]: 
+              - text: Sign in
+            - paragraph [ref=f6e43]: Enter your account details to continue.
+          - text: 
+          - generic [ref=f6e44]:
+            - generic [ref=f6e45]:
+              - generic [ref=f6e46]:
+                - generic [ref=f6e47]: 
+                - text: Email
+              - generic [ref=f6e48]:
+                - generic [ref=f6e49]: 
+                - textbox " Email" [active] [ref=f6e50]:
+                  - /placeholder: you@example.com
+            - generic [ref=f6e51]:
+              - generic [ref=f6e52]:
+                - generic [ref=f6e53]:
+                  - generic [ref=f6e54]: 
+                  - text: Password
+                - link " Forgot password?" [ref=f6e55] [cursor=pointer]:
+                  - /url: index.php?p=forgetpassword
+                  - generic [ref=f6e56]: 
+                  - text: Forgot password?
+              - generic [ref=f6e57]:
+                - generic [ref=f6e58]: 
+                - textbox " Password" [ref=f6e59]:
+                  - /placeholder: Enter your password
+                - button "แสดงรหัสผ่าน" [ref=f6e60] [cursor=pointer]:
+                  - generic [ref=f6e61]: 
+            - button " Admin Sign in " [ref=f6e62] [cursor=pointer]:
+              - generic [ref=f6e63]:
+                - generic [ref=f6e64]: 
+                - text: Admin Sign in
+              - generic [ref=f6e65]: 
+          - generic [ref=f6e66]:
+            - generic [ref=f6e67]: 
+            - generic [ref=f6e68]: Passwords are never stored in readable form.
+  - contentinfo [ref=f6e69]:
+    - generic [ref=f6e70]:
+      - generic [ref=f6e71]:
+        - generic [ref=f6e72]: 
+        - text: © 2026
+        - strong [ref=f6e73]: AUCC2027 Submission System
+      - generic [ref=f6e74]:
+        - generic [ref=f6e75]: 
+        - text: Secure Conference Digital Platform
+  - link "" [ref=f6e76] [cursor=pointer]:
+    - /url: "#"

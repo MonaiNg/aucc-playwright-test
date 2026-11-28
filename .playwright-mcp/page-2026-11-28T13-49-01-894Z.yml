@@ -1,0 +1,203 @@
+- generic [active] [ref=f10e1]:
+  - button "" [ref=f10e2] [cursor=pointer]
+  - banner [ref=f10e4]:
+    - generic [ref=f10e5]:
+      - heading [level=2] [ref=f10e6]:
+        - link " AUCC Submission System" [ref=f10e7] [cursor=pointer]:
+          - /url: index.php
+          - generic [ref=f10e8]: 
+          - generic [ref=f10e9]:
+            - strong [ref=f10e10]: AUCC
+            - generic [ref=f10e11]: Submission System
+      - text:   
+  - main [ref=f10e12]:
+    - generic [ref=f10e18]:
+      - heading " Sign up" [level=2] [ref=f10e20]:
+        - generic [ref=f10e21]: 
+        - text: Sign up
+      - text:  
+      - alert [ref=f10e22]:
+        - generic [ref=f10e23]:
+          - generic [ref=f10e24]: 
+          - generic [ref=f10e25]:
+            - heading "Please read before completing the registration form" [level=5] [ref=f10e26]
+            - paragraph [ref=f10e27]: This registration is only for students and lecturers who wish to attend the conference or submit their work.
+            - paragraph [ref=f10e28]: "* For group submissions, at least one author must register in this system."
+      - generic [ref=f10e29]:
+        - generic [ref=f10e30]:
+          - heading " Account Information" [level=5] [ref=f10e31]:
+            - generic [ref=f10e32]: 
+            - text: Account Information
+          - generic [ref=f10e33]:
+            - generic [ref=f10e34]:
+              - generic [ref=f10e35]: 
+              - text: Email
+            - generic [ref=f10e36]:
+              - generic [ref=f10e37]: 
+              - textbox "you@example.com" [ref=f10e39]
+          - generic [ref=f10e41]:
+            - generic [ref=f10e42]:
+              - generic [ref=f10e43]: 
+              - text: Password At least 8 characters with letters and numbers
+            - generic [ref=f10e44]:
+              - generic [ref=f10e45]: 
+              - textbox "Password" [ref=f10e47]
+          - generic [ref=f10e48]:
+            - generic [ref=f10e49]:
+              - generic [ref=f10e50]: 
+              - text: Confirm Password
+            - generic [ref=f10e51]:
+              - generic [ref=f10e52]: 
+              - textbox "Confirm Password" [ref=f10e54]
+        - heading " Personal Information" [level=5] [ref=f10e55]:
+          - generic [ref=f10e56]: 
+          - text: Personal Information
+        - generic [ref=f10e57]:
+          - textbox "Prefix (Thai)" [ref=f10e59]
+          - textbox "Full name (Thai)" [ref=f10e61]
+          - textbox "Prefix (English)" [ref=f10e63]
+          - textbox "Full name (English)" [ref=f10e65]
+        - generic [ref=f10e66]:
+          - generic [ref=f10e67]:
+            - generic [ref=f10e68]: 
+            - text: University *
+          - combobox " University *" [ref=f10e70]
+        - generic [ref=f10e71]:
+          - generic [ref=f10e72]:
+            - generic [ref=f10e73]: 
+            - text: Faculty / Department *
+          - textbox " Faculty / Department *" [ref=f10e74]:
+            - /placeholder: Enter faculty or department
+        - generic [ref=f10e75]:
+          - generic [ref=f10e76]:
+            - generic [ref=f10e77]: 
+            - text: Is your organization an AUCC MOU member?
+          - paragraph [ref=f10e78]: Please ask your advisor.
+          - generic [ref=f10e79]:
+            - radio "No" [checked] [ref=f10e80]
+            - generic [ref=f10e81]: "No"
+          - generic [ref=f10e82]:
+            - radio "Yes" [ref=f10e83]
+            - generic [ref=f10e84]: "Yes"
+          - generic [ref=f10e85]:
+            - generic [ref=f10e86]:
+              - generic [aria-hidden] [ref=f10e87]: 
+              - text: Organization for Follow-up (Optional)
+            - paragraph [ref=f10e88]: Select an organization here if you want your organization to include you in its summaries and follow up with you.
+            - combobox "Organization for Follow-up (Optional)" [ref=f10e89]:
+              - option "Select an organization (optional)" [selected]
+              - option "** Mahasarakham Business School, MSU"
+              - option "Faculty of Education, Thonburi Rajabhat University"
+              - option "Faculty of Industrial Education, Rajamangala University of Technology Suvarnabhumi Suphan Buri Center"
+              - option "Faculty of Business Administration and Information Technology, Rajamangala University of Technology Suvarnabhumi, Nonthaburi Center"
+              - option "**Faculty of Business Administration and Information Technology, Rajamangala University of Technology Suvarnabhumi (Phranakhon Si Ayutthaya Vasukri Center)"
+              - option "** Faculty of Business Administration and Information Technology, Rajamangala University of Technology Suvarnabhumi (RMUTSB)"
+              - option "Faculty of Business Administration and Information Technology, Rajamangala University of Technology Suvarnabhumi, Hantra Center"
+              - option "Faculty of Management Science, Thonburi Rajabhat University"
+              - option "Faculty of Information Science, Maha Sarakham University"
+              - option "Faculty of Information Technology, Maha Sarakham Rajabhat University"
+              - option "Faculty of Science, CMKL University"
+              - option "Maehongson College, ChiangMai Rajabhat University"
+              - option "Faculty of Industrial Education and Technology, Rajamangala University of Technology Srivijaya"
+              - option "Faculty of Business Administration , Rajamangala University of Technology Rattanakosin Bimikit Empire"
+              - option "Faculty of Business Administration, Rajamangala University of Technology Rattanakosin Wang Klai Kangwon Campus"
+              - option "Faculty of Business Administration, Rajamangala University of Technology Rattanakosin Salaya Campus"
+              - option "Faculty of Business Administration, Rajamangala University of Technology Srivijaya"
+              - option "Faculty of Business Administration, University of Technology Isan Nakhon Ratchasima Campus"
+              - option "Faculty of Business Administration and Management, Ubon Ratchathani Rajabhat University"
+              - option "Faculty of Business Administration and Information Technology, Rajamangala University of Technology Tawan-Ok Chakrapong Phuwanat Campus"
+              - option "Faculty of Management Sciences, Kalasin University"
+              - option "Faculty of Computer Science and Information Technology, Rambhai Barni Rajabhat University"
+              - option "Faculty of Management Science, Nakhon Sawan Rajabhat University"
+              - option "Faculty of Management Science, Pibulsongkram Rajabhat University"
+              - option "Faculty of Management Science, Thepsatri Rajabhat University"
+              - option "Faculy of management sciences and information technology Nakhon Phanom University"
+              - option "Faculty of Information Science, Burapha University Chonburi Campus"
+              - option "Faculty of Science, Naresuan University"
+              - option "Faculty of Science, Chandrakasem Rajabhat University"
+              - option "Faculty of Science, Ramkhamhaeng University"
+              - option "Faculty of Science, Silpakorn University"
+              - option "Faculty of Science, Kasetsart University Bangkhen Campus"
+              - option "Faculty of Science, King Mongkut's Institute of Technology Ladkrabang"
+              - option "Faculty of Science, Kasetsart University Sriracha Campus"
+              - option "Faculty of Science and Engineering, Kasetsart University, Chaloem Phrakiat Campus, Sakon Nakhon"
+              - option "Faculty of Science and Arts, Burapha University Chanthaburi Campus"
+              - option "Faculty of Sciences and Liberal Arts, Rajamangala University of Technology Isan, Nakhon Ratchasima Campus"
+              - option "Faculty of Science and Social Sciences, Burapha University Sakaeo Campus"
+              - option "Faculty of Science and Technology, Thammasat University"
+              - option "Faculty of Science and Technology, Thonburi Rajabhat University"
+              - option "Faculty of Science and Technology, Nakhon Pathom Rajabhat University"
+              - option "Faculty of Science and Technology, Nakhon Ratchasima Rajabhat University"
+              - option "Faculty of Science and Technology, Nakhon Sawan Rajabhat University"
+              - option "Faculty of Science and Technology, Bansomdejchaopraya Rajabhat University"
+              - option "Faculty of Science and Technology, Phranakhon Si Ayutthaya Rajabhat University"
+              - option "Faculty of Science and Technology, Pibulsongkram Rajabhat University"
+              - option "Faculty of Science and Technology, Rajanakarin Rajabhat University"
+              - option "Faculty of Science and Technology, Uttaradit Rajabhat University"
+              - option "Faculty of Science and Technology, Phetchabun Rajabhat University"
+              - option "Faculty of Science and Technology, Suan Dusit University"
+              - option "Faculty of Science and Technology, Rajamangala University of Technology Tawan-Ok Bang Phra Campus"
+              - option "Faculty of Science and Technology, Rajamangala University of Technology Srivijaya, Nakhon Si Thammarat Campus"
+              - option "Faculty of Engineering, Rajamangala University of Technology Srivijaya, Songkhla Campus"
+              - option "Faculty of Business Administration, Chaiyaphum Rajabhat University"
+              - option "Faculty of Arts and Sciences, Kasetsart University Kamphaeng Saen Campus"
+              - option "Faculty of Industry and Technology, Rajamangala University of Technology Isan Sakon Nakhon Campus"
+              - option "Faculty of Management Technology, Rajamangala University of Technology Srivijaya Nakhon Si Thammarat Campus"
+              - option "Faculty of Management Technology, Rajamangala University of Technology Isan Surin Campus"
+              - option "Faculty of Digital Technology, Chiang Rai Rajabhat University"
+              - option "Faculty of Social Technology, Rajamangala University of Technology Tawan-Ok Chanthaburi Campus"
+              - option "Faculty of Information Technology, Sripatum University Chonburi Campus"
+              - option "Faculty of Information Technology, Sripatum University Bang Khen Campus"
+              - option "Faculty of Engineering and Industrial Technology, Pibulsongkram Rajabhat University"
+              - option "Faculty of Industrial Technology, Lampang Rajabhat University"
+              - option "Faculty of Industrial Technology, Surindra Rajabhat University"
+              - option "Faculty of Industrial Technology, Ubon Ratchathani Rajabhat University"
+              - option "Faculty of Technology and Industrial Management, King Mongkut's University of Technology North Bangkok, Prachinburi Campus"
+              - option "College of Computing, Khon Kaen University"
+              - option "College of Industrial Technology and Management Rajamangala University of Technology Srivijaya"
+              - option "Electrical Engineering Academic Association (Thailand)"
+        - generic [ref=f10e90]:
+          - generic [ref=f10e91]:
+            - generic [ref=f10e92]: 
+            - text: Gender
+          - generic [ref=f10e93]:
+            - radio "Male" [ref=f10e94]
+            - generic [ref=f10e95]: Male
+          - generic [ref=f10e96]:
+            - radio "Female" [ref=f10e97]
+            - generic [ref=f10e98]: Female
+          - generic [ref=f10e99]:
+            - radio "Other" [ref=f10e100]
+            - generic [ref=f10e101]: Other
+        - generic [ref=f10e102]:
+          - generic [ref=f10e103]:
+            - generic [ref=f10e104]:
+              - generic [ref=f10e105]: 
+              - text: Mobile (Optional)
+            - textbox "Mobile Number" [ref=f10e106]
+          - generic [ref=f10e107]:
+            - generic [ref=f10e108]:
+              - generic [ref=f10e109]: 
+              - text: Registration Type
+            - combobox [ref=f10e110]:
+              - option "Select Registration Type" [selected]
+              - option "Presenter (Paper Submission)"
+              - option "Student Participant"
+              - option "Lecturer / General Participant"
+        - generic [ref=f10e111]:
+          - button " Submit" [ref=f10e112] [cursor=pointer]:
+            - generic [ref=f10e113]: 
+            - text: Submit
+          - button " Cancel" [ref=f10e114] [cursor=pointer]:
+            - generic [ref=f10e115]: 
+            - text: Cancel
+  - contentinfo [ref=f10e116]:
+    - generic [ref=f10e117]:
+      - generic [ref=f10e118]:
+        - generic [ref=f10e119]: 
+        - text: © 2026
+        - strong [ref=f10e120]: AUCC2027 Submission System
+      - generic [ref=f10e121]:
+        - generic [ref=f10e122]: 
+        - text: Secure Conference Digital Platform
+  - text: 

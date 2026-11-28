@@ -1,0 +1,124 @@
+- generic [active] [ref=f12e1]:
+  - button "" [ref=f12e2] [cursor=pointer]
+  - text:    
+  - main [ref=f12e4]:
+    - generic [ref=f12e5]:
+      - generic [aria-hidden]:
+        - generic: 
+        - generic: 0101 1100 AUCC 0010 1011
+        - generic: DATA • REVIEW • SUBMIT • CONNECT
+      - generic [ref=f12e7]:
+        - generic [ref=f12e8]:
+          - link "AUCC2027" [ref=f12e9] [cursor=pointer]:
+            - /url: index.php
+            - img "AUCC2027 logo" [ref=f12e10]
+          - generic [ref=f12e11]:
+            - generic [ref=f12e12]:
+              - generic [ref=f12e13]: 
+              - text: ภาษา
+            - generic [ref=f12e14]:
+              - link "EN" [ref=f12e15] [cursor=pointer]:
+                - /url: index.php?lang=en
+              - link "TH" [ref=f12e16] [cursor=pointer]:
+                - /url: index.php?lang=th
+        - generic [ref=f12e17]:
+          - generic [ref=f12e18]:
+            - generic [ref=f12e19]: แพลตฟอร์ม
+            - paragraph [ref=f12e21]:
+              - generic [ref=f12e22]: 
+              - text: AUCC2027 งานประชุม AUCC
+            - heading "แพลตฟอร์ม งานประชุม AUCC" [level=1] [ref=f12e23]: แพลตฟอร์มงานประชุม AUCC
+            - paragraph [ref=f12e24]: เลือกประเภทผู้ใช้งานเพื่อเข้าสู่พื้นที่ทำงานที่เหมาะกับบทบาทของคุณ ด้วยระบบที่ปลอดภัย รวดเร็ว และใช้งานง่าย
+          - generic [ref=f12e26]:
+            - generic [ref=f12e27]:
+              - generic [ref=f12e28]:
+                - generic [ref=f12e29]: 
+                - text: กำหนดการสำคัญ
+              - generic [ref=f12e30]: AUCC2027
+            - generic [ref=f12e31]:
+              - generic [aria-hidden] [ref=f12e32]: 
+              - generic [ref=f12e33]: มหาวิทยาลัยนครพนม
+            - generic [ref=f12e34]:
+              - generic [ref=f12e35]:
+                - generic [ref=f12e36]: 
+                - generic [ref=f12e37]:
+                  - generic [ref=f12e38]: วันจัดงานประชุม
+                  - strong [ref=f12e39]: 3 ก.พ. 2570 – 5 ก.พ. 2570
+              - generic [ref=f12e40]:
+                - generic [ref=f12e41]: 
+                - generic [ref=f12e42]:
+                  - generic [ref=f12e43]: วันเริ่มส่งผลงาน
+                  - strong [ref=f12e44]: 15 ต.ค. 2569
+              - generic [ref=f12e45]:
+                - generic [ref=f12e46]: 
+                - generic [ref=f12e47]:
+                  - generic [ref=f12e48]: วันสุดท้ายของการส่งผลงาน
+                  - strong [ref=f12e49]: 25 ธ.ค. 2569
+              - generic [ref=f12e50]:
+                - generic [ref=f12e51]: 
+                - generic [ref=f12e52]:
+                  - generic [ref=f12e53]: ช่วงชำระเงินล่วงหน้า
+                  - strong [ref=f12e54]: 15 ม.ค. 2570 – 30 ม.ค. 2570
+            - generic [ref=f12e55]:
+              - generic [ref=f12e56]:
+                - generic [ref=f12e57]: 
+                - text: สถานะงานประชุม
+              - strong [ref=f12e58]: เปิดรับผลงาน
+        - generic [ref=f12e60]:
+          - generic [ref=f12e61]:
+            - text: ช่องทางเข้าสู่ระบบ
+            - heading " เลือกประเภทผู้ใช้งาน" [level=2] [ref=f12e62]:
+              - generic [ref=f12e63]: 
+              - text: เลือกประเภทผู้ใช้งาน
+          - paragraph [ref=f12e64]: ระบบจะนำคุณไปยังหน้าเข้าสู่ระบบของบทบาทที่เลือก
+        - generic [ref=f12e65]:
+          - link " 01 SUBMISSION PORTAL ผู้นำเสนอ / ผู้เข้าร่วม ส่งบทความ ติดตามผล ลงทะเบียน และแจ้งการชำระเงิน เข้าสู่ระบบผู้ใช้งาน " [ref=f12e67] [cursor=pointer]:
+            - /url: index.php?p=signin&role=user
+            - generic [ref=f12e68]:
+              - generic [ref=f12e69]: 
+              - generic [ref=f12e71]: "01"
+            - generic [ref=f12e72]: SUBMISSION PORTAL
+            - heading "ผู้นำเสนอ / ผู้เข้าร่วม" [level=3] [ref=f12e73]
+            - paragraph [ref=f12e74]: ส่งบทความ ติดตามผล ลงทะเบียน และแจ้งการชำระเงิน
+            - generic [ref=f12e75]:
+              - text: เข้าสู่ระบบผู้ใช้งาน
+              - generic [ref=f12e76]: 
+          - link " 02 REVIEW WORKSPACE ผู้ประเมิน / ประธาน ประเมินบทความ ให้ข้อเสนอแนะ และบันทึกคะแนนการนำเสนอ เข้าสู่ระบบผู้ประเมิน " [ref=f12e78] [cursor=pointer]:
+            - /url: index.php?p=signin&role=reviewer
+            - generic [ref=f12e79]:
+              - generic [ref=f12e80]: 
+              - generic [ref=f12e82]: "02"
+            - generic [ref=f12e83]: REVIEW WORKSPACE
+            - heading "ผู้ประเมิน / ประธาน" [level=3] [ref=f12e84]
+            - paragraph [ref=f12e85]: ประเมินบทความ ให้ข้อเสนอแนะ และบันทึกคะแนนการนำเสนอ
+            - generic [ref=f12e86]:
+              - text: เข้าสู่ระบบผู้ประเมิน
+              - generic [ref=f12e87]: 
+          - link " 03 CONTROL CENTER ผู้ดูแลระบบ บริหารงานประชุม บทความ ผู้ประเมิน การเงิน และรายงาน เข้าสู่ระบบผู้ดูแล " [ref=f12e89] [cursor=pointer]:
+            - /url: index.php?p=signin&role=admin
+            - generic [ref=f12e90]:
+              - generic [ref=f12e91]: 
+              - generic [ref=f12e93]: "03"
+            - generic [ref=f12e94]: CONTROL CENTER
+            - heading "ผู้ดูแลระบบ" [level=3] [ref=f12e95]
+            - paragraph [ref=f12e96]: บริหารงานประชุม บทความ ผู้ประเมิน การเงิน และรายงาน
+            - generic [ref=f12e97]:
+              - text: เข้าสู่ระบบผู้ดูแล
+              - generic [ref=f12e98]: 
+        - generic [ref=f12e99]:
+          - generic [ref=f12e100]:
+            - generic [ref=f12e101]: 
+            - text: การเชื่อมต่อได้รับการป้องกัน
+          - generic [ref=f12e102]:
+            - generic [ref=f12e103]: 
+            - text: ต้องการความช่วยเหลือ? ติดต่อทีมงานประชุม AUCC2027
+  - contentinfo [ref=f12e104]:
+    - generic [ref=f12e105]:
+      - generic [ref=f12e106]:
+        - generic [ref=f12e107]: 
+        - text: © 2026
+        - strong [ref=f12e108]: AUCC2027 Submission System
+      - generic [ref=f12e109]:
+        - generic [ref=f12e110]: 
+        - text: Secure Conference Digital Platform
+  - text: 

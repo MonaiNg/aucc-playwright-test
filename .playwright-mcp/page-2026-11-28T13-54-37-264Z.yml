@@ -1,0 +1,124 @@
+- generic [active] [ref=f13e1]:
+  - button "" [ref=f13e2] [cursor=pointer]
+  - text:    
+  - main [ref=f13e4]:
+    - generic [ref=f13e5]:
+      - generic [aria-hidden]:
+        - generic: 
+        - generic: 0101 1100 AUCC 0010 1011
+        - generic: DATA • REVIEW • SUBMIT • CONNECT
+      - generic [ref=f13e7]:
+        - generic [ref=f13e8]:
+          - link "AUCC2027" [ref=f13e9] [cursor=pointer]:
+            - /url: index.php
+            - img "AUCC2027 logo" [ref=f13e10]
+          - generic [ref=f13e11]:
+            - generic [ref=f13e12]:
+              - generic [ref=f13e13]: 
+              - text: Language
+            - generic [ref=f13e14]:
+              - link "EN" [ref=f13e15] [cursor=pointer]:
+                - /url: index.php?lang=en
+              - link "TH" [ref=f13e16] [cursor=pointer]:
+                - /url: index.php?lang=th
+        - generic [ref=f13e17]:
+          - generic [ref=f13e18]:
+            - generic [ref=f13e19]: AUCC's Submission
+            - paragraph [ref=f13e21]:
+              - generic [ref=f13e22]: 
+              - text: AUCC2027 PLATFORM
+            - heading "AUCC's Submission PLATFORM" [level=1] [ref=f13e23]: AUCC's SubmissionPLATFORM
+            - paragraph [ref=f13e24]: Choose your user type to enter the workspace designed for your role. Secure, fast and simple to use.
+          - generic [ref=f13e26]:
+            - generic [ref=f13e27]:
+              - generic [ref=f13e28]:
+                - generic [ref=f13e29]: 
+                - text: IMPORTANT DATES
+              - generic [ref=f13e30]: AUCC2027
+            - generic [ref=f13e31]:
+              - generic [aria-hidden] [ref=f13e32]: 
+              - generic [ref=f13e33]: Nakhon Phanom University
+            - generic [ref=f13e34]:
+              - generic [ref=f13e35]:
+                - generic [ref=f13e36]: 
+                - generic [ref=f13e37]:
+                  - generic [ref=f13e38]: Conference date
+                  - strong [ref=f13e39]: 3 Feb 2027 – 5 Feb 2027
+              - generic [ref=f13e40]:
+                - generic [ref=f13e41]: 
+                - generic [ref=f13e42]:
+                  - generic [ref=f13e43]: Submission opens
+                  - strong [ref=f13e44]: 15 Oct 2026
+              - generic [ref=f13e45]:
+                - generic [ref=f13e46]: 
+                - generic [ref=f13e47]:
+                  - generic [ref=f13e48]: Submission deadline
+                  - strong [ref=f13e49]: 25 Dec 2026
+              - generic [ref=f13e50]:
+                - generic [ref=f13e51]: 
+                - generic [ref=f13e52]:
+                  - generic [ref=f13e53]: Early bird payment period
+                  - strong [ref=f13e54]: 15 Jan 2027 – 30 Jan 2027
+            - generic [ref=f13e55]:
+              - generic [ref=f13e56]:
+                - generic [ref=f13e57]: 
+                - text: Conference status
+              - strong [ref=f13e58]: Open for submission
+        - generic [ref=f13e60]:
+          - generic [ref=f13e61]:
+            - text: ACCESS GATEWAY
+            - heading " Choose user type" [level=2] [ref=f13e62]:
+              - generic [ref=f13e63]: 
+              - text: Choose user type
+          - paragraph [ref=f13e64]: You will be taken to the Sign in page for the selected role.
+        - generic [ref=f13e65]:
+          - link " 01 SUBMISSION PORTAL Presenter / Participant Submit papers, track decisions, register and report payments. User Sign in " [ref=f13e67] [cursor=pointer]:
+            - /url: index.php?p=signin&role=user
+            - generic [ref=f13e68]:
+              - generic [ref=f13e69]: 
+              - generic [ref=f13e71]: "01"
+            - generic [ref=f13e72]: SUBMISSION PORTAL
+            - heading "Presenter / Participant" [level=3] [ref=f13e73]
+            - paragraph [ref=f13e74]: Submit papers, track decisions, register and report payments.
+            - generic [ref=f13e75]:
+              - text: User Sign in
+              - generic [ref=f13e76]: 
+          - link " 02 REVIEW WORKSPACE Reviewer / Chair Review assigned papers, provide feedback and enter presentation scores. Reviewer Sign in " [ref=f13e78] [cursor=pointer]:
+            - /url: index.php?p=signin&role=reviewer
+            - generic [ref=f13e79]:
+              - generic [ref=f13e80]: 
+              - generic [ref=f13e82]: "02"
+            - generic [ref=f13e83]: REVIEW WORKSPACE
+            - heading "Reviewer / Chair" [level=3] [ref=f13e84]
+            - paragraph [ref=f13e85]: Review assigned papers, provide feedback and enter presentation scores.
+            - generic [ref=f13e86]:
+              - text: Reviewer Sign in
+              - generic [ref=f13e87]: 
+          - link " 03 CONTROL CENTER Administrator Manage conferences, submissions, reviewers, payments and reports. Admin Sign in " [ref=f13e89] [cursor=pointer]:
+            - /url: index.php?p=signin&role=admin
+            - generic [ref=f13e90]:
+              - generic [ref=f13e91]: 
+              - generic [ref=f13e93]: "03"
+            - generic [ref=f13e94]: CONTROL CENTER
+            - heading "Administrator" [level=3] [ref=f13e95]
+            - paragraph [ref=f13e96]: Manage conferences, submissions, reviewers, payments and reports.
+            - generic [ref=f13e97]:
+              - text: Admin Sign in
+              - generic [ref=f13e98]: 
+        - generic [ref=f13e99]:
+          - generic [ref=f13e100]:
+            - generic [ref=f13e101]: 
+            - text: Secure connection
+          - generic [ref=f13e102]:
+            - generic [ref=f13e103]: 
+            - text: Need help? Contact the conference team. AUCC2027
+  - contentinfo [ref=f13e104]:
+    - generic [ref=f13e105]:
+      - generic [ref=f13e106]:
+        - generic [ref=f13e107]: 
+        - text: © 2026
+        - strong [ref=f13e108]: AUCC2027 Submission System
+      - generic [ref=f13e109]:
+        - generic [ref=f13e110]: 
+        - text: Secure Conference Digital Platform
+  - text: 
